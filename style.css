@@ -1,0 +1,128 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    margin:0;
+    font-family:Arial, sans-serif;
+    color:#172033;
+    background:
+        radial-gradient(circle at top left, rgba(255,255,255,.78), transparent 34%),
+        linear-gradient(135deg, #5c7cfa 0%, #20c997 48%, #ffd43b 100%);
+}
+
+.container{
+    width:min(420px, calc(100% - 32px));
+    margin:70px auto;
+    padding:26px;
+    border:1px solid rgba(255,255,255,.55);
+    border-radius:18px;
+    background:rgba(255,255,255,.82);
+    box-shadow:0 24px 70px rgba(18,38,63,.22);
+    backdrop-filter:blur(14px);
+}
+
+h1{
+    margin:0 0 22px;
+    text-align:center;
+    color:#12263f;
+}
+
+input{
+    width:calc(100% - 108px);
+    padding:12px 14px;
+    border:1px solid #d8e0ec;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+input:focus{
+    border-color:#5c7cfa;
+    box-shadow:0 0 0 4px rgba(92,124,250,.16);
+}
+
+ul{
+    margin:22px 0 0;
+    padding:0;
+    list-style:none;
+}
+
+li{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:12px 14px;
+    margin-top:12px;
+    border-radius:12px;
+    background:rgba(255,255,255,.78);
+    box-shadow:0 10px 24px rgba(18,38,63,.08);
+}
+
+.task-info{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+
+li span{
+    overflow-wrap:anywhere;
+}
+
+.task-info small{
+    color:#617089;
+    font-size:12px;
+}
+
+button{
+    margin-left:5px;
+    padding:10px 13px;
+    border:0;
+    border-radius:10px;
+    color:white;
+    font-weight:700;
+    cursor:pointer;
+    background:#3b5bdb;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+
+button:hover{
+    transform:translateY(-1px);
+    box-shadow:0 8px 18px rgba(59,91,219,.25);
+    background:#2f49b5;
+}
+
+.edit{
+    background:#0ca678;
+}
+
+.edit:hover{
+    background:#087f5b;
+}
+
+.delete{
+    background:#f03e3e;
+}
+
+.delete:hover{
+    background:#c92a2a;
+}
+
+@media (max-width:480px){
+    .container{
+        margin:32px auto;
+        padding:20px;
+    }
+
+    input{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    #addBtn{
+        width:100%;
+        margin-left:0;
+    }
+}
